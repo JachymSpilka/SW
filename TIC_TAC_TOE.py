@@ -1,7 +1,3 @@
-# projekt_2_tictactoe.py - druhý projekt do Engeto Online Python Akademie
-# autor: Petr Svet
-# email: petr.svet@gmail.com
-
 def print_board(board):
     print("-------------")
     for row in board:
