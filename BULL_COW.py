@@ -1,7 +1,3 @@
-# projekt_2.py - druhý projekt do Engeto Online Python Akademie
-# autor: Petr Svet
-# email: petr.svet@gmail.com
-
 import random
 
 def generate_secret():
